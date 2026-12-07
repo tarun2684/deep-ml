@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T10:43:29.937Z",
+  "generated_at": "2026-12-07T10:50:02.060Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -96,6 +96,19 @@
       "path": "problems/0083-dot-product-calculator",
       "first_solved_at": "2026-12-07T10:43:29.183Z",
       "last_pushed_at": "2026-12-07T10:43:29.183Z",
+      "language": "python",
+      "lines": 13
+    },
+    "problem:1": {
+      "kind": "problem",
+      "id": "1",
+      "title": "Matrix-Vector Dot Product",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1",
+      "path": "problems/0001-matrix-vector-dot-product",
+      "first_solved_at": "2026-12-07T10:50:01.128Z",
+      "last_pushed_at": "2026-12-07T10:50:01.128Z",
       "language": "python",
       "lines": 13
     }
